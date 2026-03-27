@@ -1,0 +1,5 @@
+{
+  "name": "Análisis de Ventas",
+  "description": "Un panel de control moderno e interactivo para analizar datos de ventas desde archivos Excel y CSV con filtros dinámicos y KPIs.",
+  "requestFramePermissions": []
+}

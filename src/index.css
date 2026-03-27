@@ -1,0 +1,112 @@
+@import "tailwindcss";
+
+@theme {
+  --color-dashboard-bg: #0d0d14;
+  --color-dashboard-card: #151521;
+  --color-sidebar: #0d0d14;
+  --color-neon-purple: #7c4dff;
+  --color-neon-blue: #2196f3;
+  --color-neon-pink: #e91e63;
+  --color-neon-orange: #ff9800;
+  --color-neon-green: #4caf50;
+  --color-neon-yellow: #ffeb3b;
+}
+
+@layer base {
+  body {
+    @apply bg-[#0d0d14] text-slate-200 antialiased overflow-x-hidden;
+    background: 
+      radial-gradient(circle at 0% 0%, rgba(124, 77, 255, 0.03) 0%, transparent 40%),
+      radial-gradient(circle at 100% 100%, rgba(33, 150, 243, 0.03) 0%, transparent 40%),
+      #0d0d14;
+    position: relative;
+  }
+}
+
+.glass-card {
+  @apply bg-[#151521] border border-white/5 rounded-[2rem];
+  box-shadow: 0 4px 24px -1px rgba(0, 0, 0, 0.4);
+  transition: all 0.3s ease;
+}
+
+.glass-card:hover {
+  @apply border-white/10;
+  box-shadow: 0 8px 32px -1px rgba(0, 0, 0, 0.5);
+}
+
+.sidebar-item-active {
+  @apply bg-[#7c4dff] text-white shadow-lg shadow-neon-purple/20 rounded-full;
+}
+
+.neon-glow-purple {
+  filter: drop-shadow(0 0 8px rgba(124, 77, 255, 0.6));
+}
+
+.neon-glow-blue {
+  filter: drop-shadow(0 0 8px rgba(33, 150, 243, 0.6));
+}
+
+.neon-glow-pink {
+  filter: drop-shadow(0 0 8px rgba(233, 30, 99, 0.6));
+}
+
+.neon-glow-orange {
+  filter: drop-shadow(0 0 8px rgba(255, 152, 0, 0.6));
+}
+
+.neon-glow-green {
+  filter: drop-shadow(0 0 8px rgba(76, 175, 80, 0.6));
+}
+
+.neon-text-purple {
+  text-shadow: 0 0 8px rgba(124, 77, 255, 0.4);
+}
+
+.floating-circle {
+  position: fixed;
+  border-radius: 50%;
+  filter: blur(60px);
+  z-index: -1;
+  opacity: 0.2;
+  animation: float 20s infinite alternate ease-in-out;
+}
+
+@keyframes float {
+  0% { transform: translate(0, 0) scale(1); }
+  100% { transform: translate(100px, 50px) scale(1.2); }
+}
+
+.custom-scrollbar::-webkit-scrollbar {
+  width: 4px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 10px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb:hover {
+  background: rgba(255, 255, 255, 0.1);
+}
+
+/* Custom scrollbar for dark theme */
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(255, 255, 255, 0.2);
+}
